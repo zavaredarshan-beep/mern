@@ -1,0 +1,48 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf2ff;
+    text-align: center;
+}
+
+.container {
+    background-color: white;
+    width: 500px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+}
+
+h1 {
+    color: #123b70;
+}
+
+#count {
+    font-size: 60px;
+    font-weight: bold;
+    margin: 25px;
+    color: black;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.increment {
+    background-color: green;
+}
+
+.decrement {
+    background-color: red;
+}
+
+.reset {
+    background-color: gray;
+}
