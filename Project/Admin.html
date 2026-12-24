@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sunbeam | Admin workspace</title>
+    <link rel="stylesheet" href="external.css">
+    <script src="app.js" defer></script>
+</head>
+<body data-page="admin">
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar">
+            <a class="brand" href="#dashboard"><span class="sun-mark">☀</span><span><b>SUNBEAM</b><small>Course Management</small></span></a>
+            <p class="nav-label">WORKSPACE</p>
+            <nav aria-label="Admin navigation">
+                <a class="nav-link active" href="#dashboard" data-view="dashboard"><span>▦</span> Dashboard</a>
+                <a class="nav-link" href="#staff" data-view="staff"><span>♙</span> Manage Staff</a>
+                <a class="nav-link" href="#courses" data-view="courses"><span>▤</span> Manage Courses</a>
+                <a class="nav-link" href="#modules" data-view="modules"><span>▣</span> Manage Modules</a>
+                <a class="nav-link" href="#schedules" data-view="schedules"><span>◷</span> Schedule</a>
+                <a class="nav-link" href="#logs" data-view="logs"><span>☷</span> Verify Logs</a>
+                <a class="nav-link" href="#reports" data-view="reports"><span>▥</span> Reports</a>
+            </nav>
+            <button class="nav-link logout" id="logout-button"><span>↪</span> Sign out</button>
+        </aside>
+        <main class="main-content">
+            <header class="topbar">
+                <button class="icon-button menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+                <div><p class="eyebrow">SUNBEAM / ADMINISTRATION</p><h1 id="page-title">Dashboard</h1></div>
+                <div class="user-chip"><span class="avatar">A</span><span id="user-name">Administrator<small>Course coordinator</small></span></div>
+            </header>
+            <section class="page-content" id="page-content" aria-live="polite"></section>
+            <footer class="footer">Sunbeam Course Management System <span id="year"></span></footer>
+        </main>
+    </div>
+</body>
+</html>

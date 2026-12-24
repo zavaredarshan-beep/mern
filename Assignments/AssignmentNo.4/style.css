@@ -26,6 +26,9 @@ header {
     gap: 12px;
     margin-bottom: 8px;
 }
+img{
+    bacgkground: ;
+}
 .site-logo {
     width: 64px;
     height: auto;

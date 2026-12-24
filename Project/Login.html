@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sunbeam Course Management | Login</title>
+    <link rel="stylesheet" href="external.css">
+    <script src="app.js" defer></script>
+</head>
+<body class="login-page" data-page="login">
+    <main class="login-card">
+        <div class="login-brand"><span class="sun-mark">☀</span><div><strong>SUNBEAM</strong><small>Course Management System</small></div></div>
+        <h1>Welcome back</h1>
+        <p class="subtle">Sign in to continue to your workspace.</p>
+        <form id="login-form">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="name@sunbeam.edu" autocomplete="username" required>
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+            <button class="button full" type="submit">Sign in <span aria-hidden="true">→</span></button>
+            <p class="form-error" id="login-error" role="alert"></p>
+        </form>
+        <details class="demo-accounts"><summary>Demo accounts</summary><p><b>Admin:</b> admin@sunbeam.edu / admin123</p><p><b>Staff:</b> aarav@sunbeam.edu / staff123</p></details>
+        <p class="fine-print">Demo mode stores data in this browser only.</p>
+    </main>
+</body>
+</html>
